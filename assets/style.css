@@ -25,10 +25,11 @@
   --bar-pad: 12px;
   --space-1: 4px; --space-2: 6px; --space-3: 8px; --space-4: 10px; --space-5: 12px; --space-6: 14px;
   --space-7: 16px; --space-8: 20px; --space-9: 24px; --space-10: 28px; --space-11: 32px; --space-12: 36px;
-  /* Type: a serif for headings that speaks, a sans from the same family for everything you read or tap */
-  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  /* Type: Fraunces for headings that speak, Instrument Sans for everything you read or tap */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-text: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-synthesis: none;
+  font-optical-sizing: auto;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
