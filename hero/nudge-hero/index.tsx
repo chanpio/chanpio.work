@@ -125,6 +125,18 @@ export default function NudgeHero() {
                         {[...row].map((k) => <span key={k}>{k}</span>)}
                       </div>
                     ))}
+                    <div className="nh-krow nh-krow--fn">
+                      <span className="nh-fn"><Sym name="capslock" size={22} /></span>
+                      {[...'ZXCVBNM'].map((k) => <span key={k}>{k}</span>)}
+                      <span className="nh-fn"><Sym name="backspace" size={22} /></span>
+                    </div>
+                    <div className="nh-krow nh-krow--bottom">
+                      <span className="nh-fn">123</span>
+                      <span className="nh-fn nh-fn--sm">,</span>
+                      <span className="nh-space" />
+                      <span className="nh-fn nh-fn--sm">.</span>
+                      <span className="nh-fn"><Sym name="kbReturn" size={22} /></span>
+                    </div>
                   </div>
                 </div>
 

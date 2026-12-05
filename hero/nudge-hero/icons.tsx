@@ -10,8 +10,11 @@ import voice from '@material-symbols/svg-400/rounded/graphic_eq.svg?raw'
 import moreHoriz from '@material-symbols/svg-400/rounded/more_horiz.svg?raw'
 import wifi from '@material-symbols/svg-400/rounded/wifi-fill.svg?raw'
 import signal from '@material-symbols/svg-400/rounded/signal_cellular_alt-fill.svg?raw'
+import capslock from '@material-symbols/svg-400/rounded/keyboard_capslock.svg?raw'
+import backspace from '@material-symbols/svg-400/rounded/backspace.svg?raw'
+import kbReturn from '@material-symbols/svg-400/rounded/keyboard_return.svg?raw'
 
-const RAW = { back, expand, moreVert, chevronRight, chevronLeft, mood, voice, moreHoriz, wifi, signal }
+const RAW = { back, expand, moreVert, chevronRight, chevronLeft, mood, voice, moreHoriz, wifi, signal, capslock, backspace, kbReturn }
 export type IconName = keyof typeof RAW
 const D = Object.fromEntries(Object.entries(RAW).map(([k, v]) => [k, v.match(/ d="([^"]+)"/)![1]])) as Record<IconName, string>
 
