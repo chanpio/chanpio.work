@@ -86,7 +86,7 @@ a { color: inherit; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .pill:focus-visible, .skip:focus-visible { border-radius: 999px; }
 .pill:active { transform: scale(.97); }
-.card:active h3, .card:active h2, .row:active .r-title, .next-link:active b, .list-head a:active { color: var(--blue); }
+.card:active h3, .card:active h2, .row:active .r-title, .next-link:active b, .list-head a:active { color: var(--blue-text); }
 .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gutter); }
 .center { text-align: center; }
 h1, h2, h3 { font-weight: 600; letter-spacing: -0.03em; margin: 0; }
@@ -107,12 +107,12 @@ em, i { font-style: normal; }
   transition: background .2s, color .2s, border-color .2s;
 }
 .pill.dark { background: var(--ink); color: var(--paper); }
-.pill.dark:hover { background: var(--blue); color: var(--paper-fixed); }
+.pill.dark:hover { background: var(--blue-fixed); color: var(--paper-fixed); }
 .pill.soft { background: var(--soft); }
 .pill.soft:hover { background: var(--hairline); }
 .pill.light { background: var(--paper-fixed); color: var(--ink-fixed); }
 .pill.line { border-color: var(--paper-fixed); color: var(--paper-fixed); }
-.pill.line:hover, .pill.light:hover { background: var(--blue); border-color: var(--blue); color: var(--paper-fixed); }
+.pill.line:hover, .pill.light:hover { background: var(--blue-fixed); border-color: var(--blue-fixed); color: var(--paper-fixed); }
 
 /* Header */
 .site-header { position: fixed; inset: 0 0 auto; z-index: 20; padding: var(--space-5) calc(var(--edge) - var(--bar-pad)); pointer-events: none; }
@@ -133,7 +133,7 @@ em, i { font-style: normal; }
 .brand { display: inline-flex; align-items: center; gap: var(--space-4); text-decoration: none; font-family: var(--font-text); font-weight: 500; font-size: 16px; line-height: 1; letter-spacing: -0.01em; }
 .nav { display: flex; align-items: center; gap: var(--space-2); }
 .nav > a:not(.pill) { text-decoration: none; padding: var(--space-4) var(--space-5); font-weight: 500; font-size: 16px; }
-.nav > a:not(.pill):hover { color: var(--blue); }
+.nav > a:not(.pill):hover { color: var(--blue-text); }
 .nav .pill { padding: 11px 18px; }
 @media (max-width: 480px) { .nav > a[href$="#about"] { display: none; } }
 
@@ -156,7 +156,7 @@ em, i { font-style: normal; }
 /* Hero CTAs sit on the fixed sky, so like .hero-replay they pin light-stage colors instead of theme tokens */
 .hero-cta { justify-content: flex-start; margin-top: 48px; }
 .hero-cta .pill.dark { background: var(--ink-fixed); color: var(--paper-fixed); }
-.hero-cta .pill.dark:hover { background: var(--blue); color: var(--paper-fixed); }
+.hero-cta .pill.dark:hover { background: var(--blue-fixed); color: var(--paper-fixed); }
 .hero-cta .pill.soft { background: color-mix(in srgb, var(--paper-fixed) 65%, transparent); color: var(--ink-fixed); }
 .hero-cta .pill.soft:hover { background: var(--paper-fixed); }
 
@@ -253,7 +253,7 @@ em, i { font-style: normal; }
 .card-text { padding: var(--space-8) var(--space-1) 0; }
 .card-meta { color: var(--graphite); font-size: 14px; }
 .card h3, .card h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(29px, 2.8vw, 33px); line-height: 1.08; letter-spacing: -0.01em; margin: var(--space-1) 0 var(--space-3); }
-.card:hover h3, .card:hover h2 { color: var(--blue); }
+.card:hover h3, .card:hover h2 { color: var(--blue-text); }
 .card p { color: var(--graphite); margin: 0 0 var(--space-6); max-width: 46ch; }
 .card-stat { display: inline-flex; gap: var(--space-2); align-items: baseline; background: var(--soft); border-radius: 999px; padding: 7px var(--space-6); font-size: 14px; color: color-mix(in srgb, var(--ink) 64%, var(--paper)); }
 .card-stat b { color: var(--ink); font-size: 16px; }
@@ -266,7 +266,7 @@ em, i { font-style: normal; }
 .about-text { margin: 0; max-width: 30em; font-family: var(--font-display); font-size: clamp(26px, 2.8vw, 34px); line-height: 1.22; font-weight: 400; letter-spacing: -0.01em; color: var(--night-text); text-wrap: pretty; }
 .list-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-7); margin: clamp(80px, 10vw, 120px) 0 var(--space-7); }
 .list-head a { text-decoration: none; font-weight: 500; white-space: nowrap; }
-.list-head a:hover { color: var(--blue); }
+.list-head a:hover { color: var(--blue-text); }
 .rows { border-top: 1px solid var(--night-line); }
 .row {
   display: grid; grid-template-columns: minmax(0, 1fr) auto auto 20px; gap: var(--space-8); align-items: center;
@@ -275,7 +275,7 @@ em, i { font-style: normal; }
 .r-title { font-weight: 500; font-size: 19px; }
 .r-sub, .r-year { color: var(--night-dim); font-size: 14px; }
 .chev { color: var(--night-dim); font-size: 22px; text-align: right; }
-.row:hover .r-title, .row:hover .chev { color: var(--blue); }
+.row:hover .r-title, .row:hover .chev { color: var(--blue-text); }
 @media (max-width: 640px) { .row { grid-template-columns: minmax(0, 1fr) 20px; gap: var(--space-1) var(--space-5); } .r-sub { grid-column: 1; } .r-year { grid-column: 1; } .chev { grid-row: 1 / span 3; grid-column: 2; } }
 
 /* Footer */
@@ -360,7 +360,7 @@ em, i { font-style: normal; }
 .next-link { text-decoration: none; text-align: right; }
 .next-link small { display: block; color: var(--graphite); font-size: 14px; }
 .next-link b { font-weight: 600; font-size: 22px; letter-spacing: -0.02em; }
-.next-link:hover b { color: var(--blue); }
+.next-link:hover b { color: var(--blue-text); }
 @media (max-width: 600px) { br.lg { display: none; } }
 
 /* Resume */
@@ -374,7 +374,7 @@ em, i { font-style: normal; }
   font: inherit; color: var(--ink); background: none; border: 0; padding: 0 0 1px; cursor: pointer;
   text-decoration: none; border-bottom: 2px solid color-mix(in srgb, var(--blue) 35%, transparent);
 }
-.cv-links a:hover, .cv-links button:hover, .cv-foot a:hover { color: var(--blue); border-color: var(--blue); }
+.cv-links a:hover, .cv-links button:hover, .cv-foot a:hover { color: var(--blue-text); border-color: var(--blue); }
 .cv-section { margin-top: 44px; }
 .cv-label { font-family: var(--font-text); color: var(--graphite); font-size: 14px; font-weight: 400; letter-spacing: 0; line-height: 1.55; margin: 0 0 var(--space-2); }
 .cv-summary, .cv-section > p:not(.cv-label) { margin: 0; line-height: 1.65; }
@@ -387,7 +387,7 @@ em, i { font-style: normal; }
 .cv-role li::marker { color: var(--graphite); }
 .cv-role li b { color: var(--ink); font-weight: 600; }
 .cv-role li b a { color: inherit; text-decoration: none; border-bottom: 2px solid color-mix(in srgb, var(--blue) 35%, transparent); }
-.cv-role li b a:hover { color: var(--blue); border-color: var(--blue); }
+.cv-role li b a:hover { color: var(--blue-text); border-color: var(--blue); }
 .cv-role .ctx { color: var(--graphite); font-weight: 400; }
 .cv-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) 22px; margin-top: 64px; padding-top: 22px; border-top: 2px solid var(--hairline); font-size: 14px; }
 .cv-foot b { font-weight: 600; }
@@ -419,7 +419,7 @@ em, i { font-style: normal; }
 /* Case study additions */
 .outcomes.light > div { background: var(--soft); }
 .outcomes.light b { color: var(--ink); }
-.outcomes.light b em { color: var(--blue); }
+.outcomes.light b em { color: var(--blue-text); }
 .outcomes.light span { color: var(--graphite); }
 .body .outcomes.light { margin: var(--space-9) 0 var(--space-2); grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 600px) { .body .outcomes.light { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
@@ -553,7 +553,7 @@ main[class^="case-"] .body .fig.narrow > img, main[class^="case-"] .body .fig.na
 
 /* Footer: the way into /admin/ (text editing). Quiet on purpose: it is for the site owner, not visitors. */
 .fine .admin-link { margin-left: var(--space-6); padding-left: var(--space-6); border-left: 1px solid var(--hairline); color: var(--graphite); text-decoration: none; }
-.fine .admin-link:hover { color: var(--blue); }
+.fine .admin-link:hover { color: var(--blue-text); }
 .cv-foot .admin-link { margin-left: auto; color: var(--graphite); border-color: transparent; }
 
 /* Case-study layering: 30-second glance, story, evidence (2026-12-06) */
