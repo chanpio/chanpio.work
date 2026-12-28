@@ -476,6 +476,7 @@ em, i { font-style: normal; }
   width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--paper);
   font-size: 12px; color: var(--graphite); z-index: 1; }
 .flow-step:last-child { background: var(--ink-fixed); color: var(--paper-fixed); }
+.flow-step:last-child .flow-k { color: var(--blue-night); }
 .flow-k { display: block; margin-bottom: var(--space-4); font-size: 14px; font-weight: 600;
   color: var(--blue-text); }
 .flow .bubble { display: inline-block; padding: var(--space-3) var(--space-5); border-radius: 16px 16px 16px 4px; background: var(--paper);
