@@ -11,7 +11,7 @@
 <meta property="og:title" content="Circle to Search | Chanpio Park">
 <meta property="og:description" content="How Chanpio Park designed the Samsung-side gesture and selection UX for Circle to Search on Galaxy.">
 <meta property="og:url" content="https://www.chanpio.work/cts/">
-<meta property="og:image" content="https://www.chanpio.work/images/og.png">
+<meta property="og:image" content="https://www.chanpio.work/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -19,11 +19,10 @@
 <link rel="icon" href="../favicon.png" sizes="64x64" type="image/png">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=20261206a">
-<script src="../assets/site.js" defer></script>
+<link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=20270101a">
+<script src="../assets/site.js?v=20270101a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +42,7 @@
   <h1>The gesture that made search part of the screen</h1>
   <p class="meta">Samsung + Google · 2023–2024</p>
 </section>
-<div class="wrap"><figure class="cover"><img width="2019" height="1367" src="../images/cts/01.webp" alt="Circle to Search" loading="eager" fetchpriority="high" decoding="async"></figure></div>
+<div class="wrap"><figure class="cover"><picture><source type="image/avif" srcset="../images/cts/01-1200.avif 1200w, ../images/cts/01.avif 2019w" sizes="(max-width: 1080px) 100vw, 1000px"><img width="2019" height="1367" src="../images/cts/01.webp" alt="Circle to Search" loading="eager" fetchpriority="high" decoding="async"></picture></figure></div>
 <section class="dark-band">
   <div class="wrap">
     <div class="case-grid">
@@ -65,7 +64,7 @@
 <h2>Typing was the bottleneck</h2>
 <p>You see an unfamiliar spice on a cooking show, or a menu in another language. Searching for it means leaving the app, describing it in words, and coming back. In our search survey, 48% said typing queries was tedious and 21% said switching apps took too long.</p>
 
-<figure class="fig row r2"><div><img width="1472" height="1088" src="../images/cts/02.webp" alt="Pointing a phone at a Japanese menu" loading="lazy" decoding="async"></div><div><img width="1536" height="1024" src="../images/cts/03.webp" alt="An unfamiliar spice on a cooking show" loading="lazy" decoding="async"></div></figure>
+<figure class="fig row r2"><div><picture><source type="image/avif" srcset="../images/cts/02-1200.avif 1200w, ../images/cts/02.avif 1472w" sizes="(max-width: 600px) 100vw, 332px"><img width="1472" height="1088" src="../images/cts/02.webp" alt="Pointing a phone at a Japanese menu" loading="lazy" decoding="async"></picture></div><div><picture><source type="image/avif" srcset="../images/cts/03-1200.avif 1200w, ../images/cts/03.avif 1536w" sizes="(max-width: 600px) 100vw, 332px"><img width="1536" height="1024" src="../images/cts/03.webp" alt="An unfamiliar spice on a cooking show" loading="lazy" decoding="async"></picture></div></figure>
 
 <h2>Goals</h2>
 <ul>
@@ -83,23 +82,23 @@
   <div class="pick"><span class="tag">Chosen</span><h3>Long-press home handle</h3><ul><li class="pro">Quick and one-handed</li><li class="pro">Always-visible cue</li><li class="con">Small touch target</li></ul></div>
 </div>
 <p>The head of design, engineering lead, and product planning aligned on the long-press of the home handle.</p>
-<div class="full"><figure class="fig row r3"><div><video src="../images/cts/05.mp4" poster="../images/cts/05-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Prototype: long-press side key"></video></div><div><video src="../images/cts/06.mp4" poster="../images/cts/06-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Prototype: swipe up from corner"></video></div><div><video src="../images/cts/07.mp4" poster="../images/cts/07-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Prototype: long-press home handle"></video></div><figcaption>Prototypes of the three entry gestures.</figcaption></figure>
-<figure class="fig"><img width="1368" height="502" src="../images/cts/08.webp" alt="Concept testing session" loading="lazy" decoding="async"></figure></div>
+<div class="full"><figure class="fig row r3"><div><video src="../images/cts/05.mp4" poster="../images/cts/05-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="324" height="450" aria-label="Prototype: long-press side key"></video></div><div><video src="../images/cts/06.mp4" poster="../images/cts/06-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="308" height="428" aria-label="Prototype: swipe up from corner"></video></div><div><video src="../images/cts/07.mp4" poster="../images/cts/07-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="330" height="458" aria-label="Prototype: long-press home handle"></video></div><figcaption>Prototypes of the three entry gestures.</figcaption></figure>
+<figure class="fig"><picture><source type="image/avif" srcset="../images/cts/08.avif"><img width="1368" height="502" src="../images/cts/08.webp" alt="Concept testing session" loading="lazy" decoding="async"></picture></figure></div>
 
 <h2>The selection handler</h2>
 <p>I mapped the whole gesture system on the device so other designers and stakeholders could see where the new interaction fit, then introduced a new component: the selection handler. A tinted scrim settles over the screen when you select something, pulling attention to what you circled.</p>
-<div class="full bleed"><figure class="fig bleed"><img width="2400" height="1248" src="../images/cts/09.webp" alt="Gesture blueprint for the system" loading="lazy" decoding="async"><figcaption>Gesture blueprint, mapping Circle to Search against existing system gestures.</figcaption></figure>
+<div class="full bleed"><figure class="fig bleed"><picture><source type="image/avif" srcset="../images/cts/09-1200.avif 1200w, ../images/cts/09.avif 2400w" sizes="(max-width: 1080px) 100vw, 1000px"><img width="2400" height="1248" src="../images/cts/09.webp" alt="Gesture blueprint for the system" loading="lazy" decoding="async"></picture><figcaption>Gesture blueprint, mapping Circle to Search against existing system gestures.</figcaption></figure>
 <figure class="fig"><img width="2204" height="1780" src="../images/cts/10.webp" alt="Selection handler component spec" loading="lazy" decoding="async"></figure>
-<figure class="fig"><video src="../images/cts/11.mp4" poster="../images/cts/11-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Themed scrim focusing the selection"></video></figure>
+<figure class="fig"><video src="../images/cts/11.mp4" poster="../images/cts/11-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="822" height="366" aria-label="Themed scrim focusing the selection"></video></figure>
 
 <h2>Final design</h2>
 <p>Spot sneakers on Instagram, long-press the home handle, circle them, and see where to buy, without leaving the app.</p>
-<figure class="fig narrow"><video src="../images/cts/12.mp4" poster="../images/cts/12-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Circling sneakers in Instagram"></video></figure>
-<figure class="fig bleed"><img width="2233" height="929" src="../images/cts/04.webp" alt="From circle to shopping results" loading="lazy" decoding="async"></figure></div>
+<figure class="fig narrow"><video src="../images/cts/12.mp4" poster="../images/cts/12-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="608" height="1212" aria-label="Circling sneakers in Instagram"></video></figure>
+<figure class="fig bleed"><picture><source type="image/avif" srcset="../images/cts/04-1200.avif 1200w, ../images/cts/04.avif 2233w" sizes="(max-width: 1080px) 100vw, 1000px"><img width="2233" height="929" src="../images/cts/04.webp" alt="From circle to shopping results" loading="lazy" decoding="async"></picture></figure></div>
 
 <h2>Getting people to find it</h2>
 <p>People can’t use a gesture they never find, so I added a contextual tooltip that appears after someone touches the home handle 10 times without discovering the feature. The first version was text-heavy and got ignored. I cut it to a short visual prompt, and engagement with the feature rose.</p>
-<figure class="fig"><img width="2084" height="1212" src="../images/cts/13.webp" alt="Tooltip redesign: flick-up hint, first design, second design" loading="lazy" decoding="async"></figure>
+<figure class="fig"><picture><source type="image/avif" srcset="../images/cts/13-1200.avif 1200w, ../images/cts/13.avif 2084w" sizes="(max-width: 760px) 100vw, 680px"><img width="2084" height="1212" src="../images/cts/13.webp" alt="Tooltip redesign: flick-up hint, first design, second design" loading="lazy" decoding="async"></picture></figure>
 
 <div class="lesson">
   <p class="cap">Lesson learned</p>

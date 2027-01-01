@@ -11,7 +11,7 @@
 <meta property="og:title" content="Split screen for Galaxy Z Fold | Chanpio Park">
 <meta property="og:description" content="How Chanpio Park redesigned split-screen multitasking for Galaxy foldables with drag and drop and a switch button.">
 <meta property="og:url" content="https://www.chanpio.work/splitscreen/">
-<meta property="og:image" content="https://www.chanpio.work/images/og.png">
+<meta property="og:image" content="https://www.chanpio.work/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -19,11 +19,10 @@
 <link rel="icon" href="../favicon.png" sizes="64x64" type="image/png">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=20261206a">
-<script src="../assets/site.js" defer></script>
+<link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=20270101a">
+<script src="../assets/site.js?v=20270101a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +42,7 @@
   <h1>Fewer guesses, faster multitasking</h1>
   <p class="meta">Samsung · 2021</p>
 </section>
-<div class="wrap"><figure class="cover"><img width="2314" height="1079" src="../images/splitscreen/01.webp" alt="Split screen for Galaxy Z Fold" loading="eager" fetchpriority="high" decoding="async"></figure></div>
+<div class="wrap"><figure class="cover"><picture><source type="image/avif" srcset="../images/splitscreen/01-1200.avif 1200w, ../images/splitscreen/01.avif 2314w" sizes="(max-width: 1080px) 100vw, 1000px"><img width="2314" height="1079" src="../images/splitscreen/01.webp" alt="Split screen for Galaxy Z Fold" loading="eager" fetchpriority="high" decoding="async"></picture></figure></div>
 <section class="dark-band">
   <div class="wrap">
     <div class="case-grid">
@@ -73,26 +72,26 @@
   <li>Swapping one app inside a pair caused errors and hesitation</li>
   <li>Hidden gestures like long-press or pinch were almost never discovered</li>
 </ul>
-<figure class="fig bleed"><img width="1400" height="335" src="../images/splitscreen/02.webp" alt="Task flow breakdown across launch, pair, switch, exit" loading="lazy" decoding="async"></figure>
+<figure class="fig bleed"><picture><source type="image/avif" srcset="../images/splitscreen/02.avif"><img width="1400" height="335" src="../images/splitscreen/02.webp" alt="Task flow breakdown across launch, pair, switch, exit" loading="lazy" decoding="async"></picture></figure>
 
 <p class="layer-label">Evidence · decisions, tests, rejected directions</p>
 <h2>Exploring two problems</h2>
 <h3>Launching an app pair</h3>
-<figure class="fig row r2"><div><img width="1802" height="648" src="../images/splitscreen/03.webp" alt="Pinch gesture" loading="lazy" decoding="async"></div><div><img width="700" height="286" src="../images/splitscreen/04.webp" alt="Drag and drop" loading="lazy" decoding="async"></div></figure>
+<figure class="fig row r2"><div><picture><source type="image/avif" srcset="../images/splitscreen/03-1200.avif 1200w, ../images/splitscreen/03.avif 1802w" sizes="(max-width: 600px) 100vw, 332px"><img width="1802" height="648" src="../images/splitscreen/03.webp" alt="Pinch gesture" loading="lazy" decoding="async"></picture></div><div><picture><source type="image/avif" srcset="../images/splitscreen/04.avif"><img width="700" height="286" src="../images/splitscreen/04.webp" alt="Drag and drop" loading="lazy" decoding="async"></picture></div></figure>
 <div class="compare">
   <div><h3>Pinch gesture</h3><ul><li class="pro">Intuitive</li><li class="con">Limited by finger reach across pages</li></ul></div>
   <div class="pick"><span class="tag">Chosen</span><h3>Drag and drop</h3><ul><li class="pro">Intuitive and flexible</li><li class="con">Needs light guidance</li></ul></div>
 </div>
 <h3>Swapping one app in a pair</h3>
-<figure class="fig row r2"><div><img width="551" height="157" src="../images/splitscreen/05.webp" alt="Switch button" loading="lazy" decoding="async"></div><div><img width="500" height="110" src="../images/splitscreen/06.webp" alt="Two-finger swipe" loading="lazy" decoding="async"></div></figure>
+<figure class="fig row r2"><div><picture><source type="image/avif" srcset="../images/splitscreen/05.avif"><img width="551" height="157" src="../images/splitscreen/05.webp" alt="Switch button" loading="lazy" decoding="async"></picture></div><div><picture><source type="image/avif" srcset="../images/splitscreen/06.avif"><img width="500" height="110" src="../images/splitscreen/06.webp" alt="Two-finger swipe" loading="lazy" decoding="async"></picture></div></figure>
 <div class="compare">
   <div class="pick"><span class="tag">Chosen</span><h3>Switch button</h3><ul><li class="pro">Visible and predictable</li><li class="con">One extra tap</li></ul></div>
   <div><h3>Two-finger swipe</h3><ul><li class="pro">Quick</li><li class="con">Hard to discover, less reliable</li></ul></div>
 </div>
 <p>We tested with six people who multitask on Galaxy tablets or foldables.</p>
-<figure class="fig"><img width="500" height="443" src="../images/splitscreen/07.webp" alt="Concept testing session" loading="lazy" decoding="async"></figure>
+<figure class="fig"><picture><source type="image/avif" srcset="../images/splitscreen/07.avif"><img width="500" height="443" src="../images/splitscreen/07.webp" alt="Concept testing session" loading="lazy" decoding="async"></picture></figure>
 <p class="quote">“It’s easy. Even my mom could spot the button.”<cite>Participant, on the switch button</cite></p>
-<div class="full bleed"><figure class="fig row r2"><div><video src="../images/splitscreen/09.mp4" poster="../images/splitscreen/09-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Final: drag from Recents to pair"></video></div><div><video src="../images/splitscreen/08.mp4" poster="../images/splitscreen/08-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Final: tap the switch button to swap"></video></div></figure></div>
+<div class="full bleed"><figure class="fig row r2"><div><video src="../images/splitscreen/09.mp4" poster="../images/splitscreen/09-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="524" height="640" aria-label="Final: drag from Recents to pair"></video></div><div><video src="../images/splitscreen/08.mp4" poster="../images/splitscreen/08-poster.avif" data-autoplay muted loop playsinline preload="metadata" width="354" height="376" aria-label="Final: tap the switch button to swap"></video></div></figure></div>
 
 <h2>Validating the final design</h2>
 <ul>
