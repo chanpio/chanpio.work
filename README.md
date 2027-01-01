@@ -41,17 +41,6 @@ Files live at `images/<project>/<number>.webp` or `.mp4`. Swap any one by replac
 
 Now Nudge (`images/nudge/d-*.webp`) and Gemini Automation (`images/automation/`) images were cropped from the case study deck.
 
-## Content to verify before going live
-
-These lines were rewritten or drafted. Check each one is accurate and cleared to publish.
-
-- **Now Nudge and Gemini Automation**: rewritten from the interview deck, which is marked Confidential. Confirm the usage data (1:200, 26%, 52%, 1.4x, 2%) and Google's first-implementation screens are cleared for public use.
-- **Circle to Search 80%**: reworded from "10 mins to 2 mins" to "less time to complete a visual search task in testing". Confirm the basis.
-- **Samsung Pay 14%**: now "lift in share of the promoted credit card". Confirm meaning.
-- **Samsung Pay years**: set to 2014–2019 from your resume. The web checkout itself may be narrower.
-- **Years of experience**: removed everywhere on purpose (no tenure counts, no roles before 2014, no graduation years). Keep it that way.
-- **Phone number**: removed from the site on purpose. Email and LinkedIn only.
-
 ## Admin (text editing)
 
 `/admin/` edits page text in place and commits straight to `main` (GitHub Pages redeploys in 1–2 minutes). Every page links to it from the footer ("Admin"), opening the editor on that page.
